@@ -1,0 +1,336 @@
+body {
+    margin: 0;
+    background-color: #121212;
+    color: #ffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+}
+
+h1 {
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+h2 {
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-family: 'Space Mono', monospace;
+}
+
+
+p {
+    font-family: 'Fira Code', monospace;
+}
+
+/* --- Main Header Layout (Desktop First) --- */
+#main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    box-sizing: border-box;
+    background-color: rgba(18, 18, 18, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    font-size: 1.1rem;
+}
+
+.desktop-nav {
+    display: flex;
+    gap: 35px;
+}
+
+.desktop-nav a,
+.desktop-socials a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.desktop-nav a:hover,
+.desktop-socials a:hover {
+    color: #ffffff;
+}
+
+.desktop-socials {
+    display: flex;
+    gap: 25px;
+}
+
+/* --- Mobile Hamburger Button Container --- */
+#nav-container {
+    display: none;
+    /* Hides the whole container wrapper on desktop */
+}
+
+
+/* --- Main Layout Wrapper --- */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 100px 5% 40px 5%;
+    box-sizing: border-box;
+}
+
+/* Row holding Image on Left and Text on Right */
+.content-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    width: 100%;
+    max-width: 1050px;
+}
+
+.portrait-wrapper {
+    flex-shrink: 0;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 450px;
+}
+
+.main-title {
+    font-size: 2.8rem;
+    color: #ffffff;
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #888888;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.canvas-container {
+    position: relative;
+    cursor: pointer;
+}
+
+canvas {
+    background: #121212;
+    border: none;
+    box-shadow: none;
+    border-radius: 8px;
+    cursor: none;
+}
+
+
+/* --- Mobile Hamburger Button Styles --- */
+#menu-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    padding: 0;
+}
+
+#menu-btn span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #ffff;
+    border-radius: 2px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* --- Side Menu Drawer Styles --- */
+.menu-drawer {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 260px;
+    height: 100vh;
+    background-color: #161616;
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+    transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+    z-index: 999;
+    box-sizing: border-box;
+    padding: 100px 30px 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-drawer.open {
+    right: 0;
+}
+
+.menu-content h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+.menu-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-content li {
+    margin: 15px 0;
+}
+
+.menu-content a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+
+.menu-content a:hover {
+    color: #888888;
+}
+
+.social-logos {
+    display: flex;
+    gap: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 20px;
+}
+
+.social-logos a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.social-logos a:hover {
+    color: #ffffff;
+}
+
+#menu-btn.open span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+#menu-btn.open span:nth-child(2) {
+    opacity: 0;
+}
+
+#menu-btn.open span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+
+/* --- Responsive Media Query (Switches to Mobile View when resized) --- */
+/* --- Responsive Media Query (Switches to Mobile View when resized) --- */
+@media (max-width: 900px) {
+
+    .desktop-nav,
+    .desktop-socials {
+        display: none;
+    }
+
+    #nav-container {
+        display: flex;
+        /* Makes the wrapper container show up on mobile */
+    }
+
+    #main-header {
+        padding: 20px 25px;
+    }
+}
+
+/* --- Fading ASCII Dividers --- */
+.ascii-divider {
+    font-family: 'Space Mono', monospace;
+    font-size: 1rem;
+    color: #ffffff;
+    letter-spacing: 8px;
+    text-align: center;
+    margin: 80px auto;
+    width: 80%;
+    max-width: 600px;
+    opacity: 0.5;
+
+    /* This creates the smooth fade effect on both ends */
+    -webkit-mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+}
+
+/* --- About Section & Tech Badges --- */
+.about-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.skills-container {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skills-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.9rem;
+    color: #6bf8ff;
+    /* Your signature cyan color */
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    max-width: 600px;
+}
+
+.skill-tag {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.85rem;
+    color: #e0e0e0;
+    background-color: #1a1a1a;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+    user-select: none;
+}
+
+.skill-tag:hover {
+    border-color: #6bf8ff;
+    color: #6bf8ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(107, 248, 255, 0.15);
+}

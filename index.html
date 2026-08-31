@@ -2,15 +2,117 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenna Dee - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <h1>Jenna Dee</h1>
-    <p>Testing</p>
+    <!-- Header Section -->
+    <header id="main-header">
+        <!-- Logo / Name -->
+        <a href="#" class="logo">Jenna Dee</a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="desktop-nav">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#">Projects</a>
+            <a href="#">Experience</a>
+            <a href="#">Certification</a>
+        </nav>
+
+        <!-- Desktop Social Links -->
+        <div class="desktop-socials">
+            <a href="https://github.com/JennaDee" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/jenna-dee-manuel-370141342/" target="_blank">LinkedIn</a>
+            <a href="https://www.instagram.com/jennadeemanuel/" target="_blank">Instagram</a>
+        </div>
+
+        <!-- Mobile Hamburger Button Container (Hidden on Full Screen) -->
+        <div id="nav-container">
+            <button id="menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Side Menu Drawer (Slides out on Mobile) -->
+    <div id="side-menu" class="menu-drawer">
+        <div class="menu-content">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Experience</a></li>
+                <li><a href="#">Certification</a></li>
+            </ul>
+        </div>
+        <div class="social-logos">
+            <a href="https://github.com/JennaDee" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/jenna-dee-manuel-370141342/" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Home Section -->
+        <div class="content-row">
+            <div class="portrait-wrapper">
+                <img id="sourceImage" src="profile.png" style="display:none;" alt="Source">
+                <canvas id="portraitCanvas"></canvas>
+            </div>
+            <div class="text-content">
+                <h1 class="main-title">Hi, this is <span
+                        style="color: #6bf8ff; font-weight: 500; font-family: 'Space Mono', monospace;">Jenna</span>!
+                </h1>
+                <p class="subtitle">2nd year Computer Science student at Pamantasan ng Lungsod ng Maynila. An aspiring
+                    full stack developer and AI engineer based in the Philippines. My motto
+                    in life is "live, laugh, love tech".
+                </p>
+            </div>
+        </div>
+
+        <!-- ASCII Divider -->
+        <div class="ascii-divider">. : - * • * - : . . : - * • * - : . . : - * • * - : .</div>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h2>
+                // About Me
+            </h2>
+            <p class="section-text"
+                style="font-family: 'Fira Code', monospace; color: #aaaaaa; line-height: 1.6; max-width: 800px; text-align: center;">
+                I love building creative web applications, exploring artificial intelligence, and learning new tools
+                that push the boundaries of what code can do. When I'm not coding or studying for CS classes, you'll
+                probably find me tinkering with new tech projects!
+            </p>
+
+            <!-- Skills & Tech Stack -->
+            <div class="skills-container">
+                <p class="skills-label">// Technologies & Languages I'm Exploring</p>
+                <div class="skills-grid">
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                </div>
+            </div>
+        </section>
+        <!-- ASCII Divider -->
+        <div class="ascii-divider">. : - * • * - : . . : - * • * - : . . : - * • * - : .</div>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
