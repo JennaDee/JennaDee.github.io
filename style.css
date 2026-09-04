@@ -1,3 +1,13 @@
+/* Enable smooth scrolling across the page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Offset so the fixed header doesn't cover section headings */
+section {
+    scroll-margin-top: 100px;
+}
+
 body {
     margin: 0;
     background-color: #121212;
@@ -336,6 +346,16 @@ canvas {
 }
 
 /* --- Projects Section --- */
+.project-card:last-child {
+    margin-bottom: 0;
+}
+
+.projects-grid-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
 .projects-section {
     display: flex;
     flex-direction: column;
@@ -353,6 +373,8 @@ canvas {
     width: 100%;
     box-sizing: border-box;
     transition: all 0.3s ease;
+    margin-bottom: 35px;
+    /* <--- THIS IS THE MAGIC FIX */
 }
 
 .project-card:hover {
@@ -400,4 +422,10 @@ canvas {
 .project-link:hover {
     gap: 10px;
     color: #ffffff;
+}
+
+/* Add space specifically below the first project card */
+.project-card:first-child {
+    margin-bottom: 40px;
+    /* Adjust this to 40px, 50px, or whatever feels right */
 }
