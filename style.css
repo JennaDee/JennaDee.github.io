@@ -334,3 +334,70 @@ canvas {
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(107, 248, 255, 0.15);
 }
+
+/* --- Projects Section --- */
+.projects-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    margin: 80px auto 40px auto;
+}
+
+.project-card {
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    border-color: #6bf8ff;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(107, 248, 255, 0.08);
+}
+
+.project-info h3 {
+    font-family: 'Space Mono', monospace;
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin: 10px 0 15px 0;
+}
+
+.project-badge {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.75rem;
+    color: #6bf8ff;
+    background-color: rgba(107, 248, 255, 0.1);
+    padding: 4px 10px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.project-info p {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+    color: #aaaaaa;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.project-link {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.9rem;
+    color: #6bf8ff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: gap 0.2s ease;
+}
+
+.project-link:hover {
+    gap: 10px;
+    color: #ffffff;
+}
