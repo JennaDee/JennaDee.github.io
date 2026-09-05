@@ -429,3 +429,17 @@ canvas {
     margin-bottom: 40px;
     /* Adjust this to 40px, 50px, or whatever feels right */
 }
+
+.project-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.project-year {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.8rem;
+    color: #888888;
+    letter-spacing: 1px;
+}
