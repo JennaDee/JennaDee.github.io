@@ -443,3 +443,9 @@ canvas {
     color: #888888;
     letter-spacing: 1px;
 }
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
